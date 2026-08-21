@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-08-21T04:31:31.330310Z",
+  "_captured_run_id": "r_285bb294a26e4727aadea7ff1e0fc816",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Model is not full rank for model MODEL1."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

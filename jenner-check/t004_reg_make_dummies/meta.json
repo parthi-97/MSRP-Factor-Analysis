@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_reg_make_dummies",
+  "source_file": "myproject.sas",
+  "source_blob_sha": "e9042586df0a20f86d8d17244b5ba9bf53197b1d",
+  "source_commit": "75a81686eef05eecf5c7d6c344e8689f59c5e7b0",
+  "notes": "PROC REG with the make-dummy variable-range list (model MSRP = Acura -- Volvo), unchanged from myproject.sas's 'Try out the make first' step. 'prepare' is rebuilt as a small inline sample of the 38 make-dummy columns (one-hot per row) the source script regresses on. With only 11 rows against 37 predictors the model is rank-deficient, matching the author's own comment that this attempt has too few observations for reliable estimates."
+}

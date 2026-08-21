@@ -1,0 +1,10 @@
+
+    MAKE               MODEL   MSRP  Noofdr  Fuel_eco  Acura  Audi  BMW  Sedan  Asia  Euro  USA  FRONT  REAR
+Acura     RSX Type S 2dr      23820       2     27.15      1     0    0      1     1     0    0      1     0
+Acura     TL 4dr              33195       4      23.6      1     0    0      1     1     0    0      1     0
+Audi      A4 3.0 Quattro 4dr  33430       4      22.6      0     1    0      1     0     0    0      0     0
+BMW       325i 4dr            30795       4      22.6      0     0    1      1     0     0    0      0     1
+Volvo     S40 4dr             24425       4     25.15      0     0    0      1     0     0    0      1     0
+Buick     Century Custom 4dr  22180       4     24.05      0     0    0      1     0     0    1      1     0
+Cadillac  CTS 4dr             30545       4     22.05      0     0    0      1     0     0    1      0     1
+

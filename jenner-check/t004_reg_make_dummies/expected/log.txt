@@ -1,0 +1,53 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA prepare
+
+NOTE: Processing inline DATALINES (11 lines)
+
+NOTE: Read 11 rows from DATALINES.
+NOTE: Wrote prepare (11 rows, 39 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC REG data=prepare
+
+NOTE: <jenner-runtime>: RuntimeWarning: divide by zero encountered in divide
+NOTE:   return 1 - (np.divide(self.nobs - self.k_constant, self.df_resid)
+NOTE: <jenner-runtime>: RuntimeWarning: invalid value encountered in scalar multiply
+NOTE:   return 1 - (np.divide(self.nobs - self.k_constant, self.df_resid)
+NOTE: <jenner-runtime>: RuntimeWarning: divide by zero encountered in scalar divide
+NOTE:   return np.dot(wresid, wresid) / self.df_resid
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: Model is not full rank for model MODEL1. Estimates for the following parameters are set to 0 and their degrees of freedom reported as 0:
+NOTE:   Chrysler = 0
+NOTE:   Dodge = 0
+NOTE:   GMC = 0
+NOTE:   Hummer = 0
+NOTE:   Hyundai = 0
+NOTE:   Infiniti = 0
+NOTE:   Isuzu = 0
+NOTE:   Jaguar = 0
+NOTE:   Jeep = 0
+NOTE:   Kia = 0
+NOTE:   Land_Rover = 0
+NOTE:   Lexus = 0
+NOTE:   Lincoln = 0
+NOTE:   MINI = 0
+NOTE:   Mazda = 0
+NOTE:   Mercedes = 0
+NOTE:   Mercury = 0
+NOTE:   Mitsubishi = 0
+NOTE:   Nissan = 0
+NOTE:   Oldsmobile = 0
+NOTE:   Pontiac = 0
+NOTE:   Porsche = 0
+NOTE:   Saab = 0
+NOTE:   Saturn = 0
+NOTE:   Scion = 0
+NOTE:   Toyota = 0
+NOTE:   Volkswagen = Intercept - 1 * acura - 1 * audi - 1 * bmw - 1 * buick - 1 * cadillac - 1 * chevrolet - 1 * ford - 1 * honda - 1 * subaru - 1 * suzuki
+NOTE:   Volvo = 0
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: PROC REG ODS Graphics generated.

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_prepare_dummies",
+  "source_file": "myproject.sas",
+  "source_blob_sha": "e9042586df0a20f86d8d17244b5ba9bf53197b1d",
+  "source_commit": "75a81686eef05eecf5c7d6c344e8689f59c5e7b0",
+  "notes": "The 'data prepare' step: door-count extraction via FIND/SUBSTR/INPUT (author's 'method 2'), the Fuel_eco blend, and the four dummy-variable arrays (make/type/origin/drivetrain), all unchanged from myproject.sas. 'cars' is rebuilt as a small inline sample with MODEL strings that include embedded '2dr'/'4dr' door-count tokens, read via a pipe-delimited INFILE so multi-word MODEL values survive. Confirmed while testing: the author's own Origin dummy array checks for the literal 'Euro', but the source data's Origin value is 'Europe' (per europe.xlsx), so the Euro dummy is always 0 for European cars in the original script too -- reproduced faithfully here, not something introduced by this bundle."
+}

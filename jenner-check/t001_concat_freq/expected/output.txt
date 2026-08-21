@@ -1,0 +1,38 @@
+                                                   The FREQ Procedure
+
+                                        Cumulative    Cumulative
+MAKE          Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+Acura                 2     15.38            2        15.38
+Audi                  1      7.69            3        23.08
+BMW                   1      7.69            4        30.77
+Buick                 1      7.69            5        38.46
+Cadillac              1      7.69            6        46.15
+Chevrolet             1      7.69            7        53.85
+Ford                  1      7.69            8        61.54
+Honda                 2     15.38           10        76.92
+Toyota                1      7.69           11        84.62
+Volkswagen            1      7.69           12        92.31
+Volvo                 1      7.69           13       100.00
+
+                                    Cumulative    Cumulative
+TYPE      Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+Hybrid            1      7.69            1         7.69
+SUV               3     23.08            4        30.77
+Sedan             8     61.54           12        92.31
+Sports            1      7.69           13       100.00
+
+                                    Cumulative    Cumulative
+Origin    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+Asia              5     38.46            5        38.46
+Europe            4     30.77            9        69.23
+USA               4     30.77           13       100.00
+
+                                        Cumulative    Cumulative
+DriveTrain    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+All                   3     23.08            3        23.08
+Front                 7     53.85           10        76.92
+Rear                  3     23.08           13       100.00
