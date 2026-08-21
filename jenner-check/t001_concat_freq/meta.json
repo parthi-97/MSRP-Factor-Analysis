@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_concat_freq",
+  "source_file": "myproject.sas",
+  "source_blob_sha": "e9042586df0a20f86d8d17244b5ba9bf53197b1d",
+  "source_commit": "75a81686eef05eecf5c7d6c344e8689f59c5e7b0",
+  "notes": "Region concatenation (data allregion; set asia europe usa;) + the PROC FREQ tables statement, unchanged from myproject.sas. The three PROC IMPORT xlsx reads are replaced with small inline DATALINES samples of the same six-column shape (Make/Model/Type/Origin/DriveTrain/MSRP)."
+}

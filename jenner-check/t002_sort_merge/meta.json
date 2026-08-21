@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_sort_merge",
+  "source_file": "myproject.sas",
+  "source_blob_sha": "e9042586df0a20f86d8d17244b5ba9bf53197b1d",
+  "source_commit": "75a81686eef05eecf5c7d6c344e8689f59c5e7b0",
+  "notes": "PROC SORT (by MAKE MODEL) on both sides + the one-to-one DATA MERGE building the 'cars' dataset, unchanged from myproject.sas. allregion/carspec are rebuilt as small inline samples sharing MAKE/MODEL keys so the merge actually matches rows."
+}

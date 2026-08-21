@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_reg_final_model",
+  "source_file": "myproject.sas",
+  "source_blob_sha": "e9042586df0a20f86d8d17244b5ba9bf53197b1d",
+  "source_commit": "75a81686eef05eecf5c7d6c344e8689f59c5e7b0",
+  "notes": "PROC REG with the author's final reduced model (model MSRP = EngineSize -- Horsepower Noofdr Fuel_eco), unchanged from myproject.sas's last variable-selection step -- the one the author reports converging on with an adjusted R-sq of 0.7549 on the full dataset. 'prepare' is rebuilt as a small inline sample of the five numeric predictors so the model actually fits (our small sample's R-sq differs from the author's, as expected for a mock subsample)."
+}

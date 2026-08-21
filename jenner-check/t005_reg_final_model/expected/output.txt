@@ -1,0 +1,25 @@
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: MSRP                                                
+
+Source                 DF    Sum of Squares      Mean Square   F Value    Pr > F
+---------------  --------  ----------------  ---------------  --------  --------
+Model                   5  2767206060.08929  553441212.01786      1.91    0.2467
+Error                   5  1445745094.45616  289149018.89123                    
+Corrected Total        10  4212951154.54545                                     
+
+Root MSE       17004.38234    R-Square            0.6568
+Dependent Mean   32346.36364    Adj R-Sq            0.3137
+Coeff Var         52.56969
+
+                         Parameter Estimates                          
+
+Variable          DF      Estimate  Standard Error   t Value  Pr > |t|
+----------  --------  ------------  --------------  --------  --------
+Intercept          1  -27964.24817     65313.85979     -0.43    0.6864
+EngineSize         1  -13769.13422     16281.53853     -0.85    0.4363
+Cylinders          1    9995.59314     11128.43028      0.90    0.4102
+Horsepower         1     279.10467       241.34828      1.16    0.2997
+Noofdr             1   -5462.98337      6533.76244     -0.84    0.4412
+Fuel_eco           1     359.29630      1210.68074      0.30    0.7786
+
